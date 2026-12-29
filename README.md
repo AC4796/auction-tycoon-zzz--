@@ -5,7 +5,7 @@
 原插件：[auction-tycoon](https://github.com/yyRobin1134/auction-tycoon) by yyRobin1134（GPL-3.0）
 原插件：[auction-tycoon-zzz](https://github.com/sr420r/auction-tycoon-zzz) by sr420r（GPL-3.0）
 
-本分支僅debug。
+看他們issue有人提但都沒修所以fork，本分支僅debug。
 
 ---
 
@@ -31,6 +31,12 @@
   - 线索面板读取与 OCR 精度记录
   - 会话状态机、结算对账、对局记录与复盘
   - 悬浮窗框架、抢拍与终拍的点击时序
+- 许可证：GPL-3.0（本分支沿用）
+
+### 3. auction-tycoon-zzz — 基础
+
+- 仓库：<https://github.com/sr420r/auction-tycoon-zzz>
+- 本项目基于其 **1.2.59** 版，保留了：all
 - 许可证：GPL-3.0（本分支沿用）
 
 ---
