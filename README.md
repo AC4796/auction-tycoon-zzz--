@@ -252,26 +252,6 @@
 
 ---
 
-## 仓库结构
-
-```
-auction-tycoon-zzz/
-├── .github/workflows/        # validate.yml（每次推送校验）、release.yml（推 v* tag 发版）
-├── LICENSE
-├── README.md
-└── auction_tycoon_zzz/       # 插件包目录（= APP_ID = plugin.json.id）
-    ├── __init__.py
-    ├── plugin.json
-    ├── const.py / factory.py
-    ├── app.py 等插件源码与资源
-    ├── ml/                   # 本地小 AI 模型
-    └── zzz_engine/           # 引擎 .dat 文件与 python312_part1/2.zip
-```
-
-发版：推送 `v<version>` tag（例如 `v1.2.59`），GitHub Actions 会运行官方校验与打包脚本，生成 `auction_tycoon_zzz.zip` 并创建 Release 附件。`versionCode` 每次发版必须递增。
-
----
-
 ## 许可
 
 - 本项目代码：GPL-3.0-only（继承 auction-tycoon）
